@@ -1,7 +1,7 @@
 {
- "key": "3e28b86d",
+ "key": "f4742491",
  "stars": 1,
- "contributions": 466,
+ "contributions": 467,
  "repos": 13,
  "followers": 0,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Dart",
-   3981550
+   4015269
   ],
   [
    "JavaScript",
@@ -121,11 +121,15 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
