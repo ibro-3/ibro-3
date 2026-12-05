@@ -1,8 +1,8 @@
 {
- "key": "efd14680",
+ "key": "5044a1f3",
  "stars": 1,
- "contributions": 503,
- "repos": 13,
+ "contributions": 524,
+ "repos": 14,
  "followers": 0,
  "languages": [
   [
@@ -19,19 +19,19 @@
   ],
   [
    "CSS",
-   221825
+   285589
+  ],
+  [
+   "TypeScript",
+   280980
   ],
   [
    "HTML",
    159462
   ],
   [
-   "TypeScript",
-   144869
-  ],
-  [
-   "Jupyter Notebook",
-   127986
+   "Python",
+   147191
   ]
  ],
  "days": [
@@ -141,15 +141,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 21,
     "day": 5,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 35,
-  "longest": 35
+  "current": 36,
+  "longest": 36
  },
  "pins": [
   {
@@ -181,6 +181,15 @@
     "flutter",
     "yt-dlp"
    ]
+  },
+  {
+   "name": "ydj2",
+   "url": "https://github.com/ibro-3/ydj2",
+   "text": "Yellow Djibouti — annuaire local des entreprises et services à Djibouti (Next.js + TypeScript)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
   },
   {
    "name": "wishare",
