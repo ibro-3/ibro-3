@@ -1,7 +1,7 @@
 {
- "key": "a533cac5",
+ "key": "8405bea5",
  "stars": 1,
- "contributions": 548,
+ "contributions": 549,
  "repos": 14,
  "followers": 0,
  "languages": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 6,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
