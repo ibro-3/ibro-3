@@ -1,17 +1,17 @@
 {
- "key": "bd7e888d",
+ "key": "1bb4c3c",
  "stars": 1,
- "contributions": 568,
- "repos": 14,
+ "contributions": 586,
+ "repos": 15,
  "followers": 0,
  "languages": [
   [
-   "Rust",
-   4312660
+   "Dart",
+   5072224
   ],
   [
-   "Dart",
-   4196417
+   "Rust",
+   4312660
   ],
   [
    "JavaScript",
@@ -37,49 +37,12 @@
  "days": [
   [
    {
-    "c": 8,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 28,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 13,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 15,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 13,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 28,
-    "today": false
-   }
-  ],
-  [
-   {
     "c": 2,
     "day": 29,
     "today": false
    },
    {
-    "c": 7,
+    "c": 8,
     "day": 30,
     "today": false
    },
@@ -99,7 +62,7 @@
     "today": false
    },
    {
-    "c": 14,
+    "c": 16,
     "day": 4,
     "today": false
    },
@@ -141,14 +104,27 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 15,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 39
  },
  "pins": [
@@ -181,6 +157,15 @@
     "flutter",
     "yt-dlp"
    ]
+  },
+  {
+   "name": "snarf",
+   "url": "https://github.com/ibro-3/snarf",
+   "text": "A Material 3 Expressive download manager powered by yt-dlp.",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
   },
   {
    "name": "ydj2",
