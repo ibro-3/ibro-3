@@ -22,6 +22,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: ibro-3/material3-github-profile@v1.0.0
+      - uses: ibro-3/material3-github-profile@v1.0.1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}

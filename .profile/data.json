@@ -1,5 +1,5 @@
 {
- "key": "2bc4eda8",
+ "key": "664a1d4e",
  "stars": 1,
  "contributions": 694,
  "repos": 15,
@@ -15,59 +15,66 @@
   ],
   [
    "JavaScript",
-   1097384
+   2752508
+  ],
+  [
+   "HTML",
+   2306210
+  ],
+  [
+   "CSS",
+   845631
   ],
   [
    "TypeScript",
    319972
   ],
   [
-   "CSS",
-   280087
-  ],
-  [
-   "HTML",
-   159562
-  ],
-  [
    "Jupyter Notebook",
-   127986
+   317264
   ]
  ],
  "days": [
   [
    {
     "c": 2,
+    "l": 1,
     "day": 29,
     "today": false
    },
    {
     "c": 8,
+    "l": 1,
     "day": 30,
     "today": false
    },
    {
     "c": 3,
+    "l": 1,
     "day": 1,
     "today": false
    },
    {
     "c": 14,
+    "l": 2,
     "day": 2,
     "today": false
    },
    {
     "c": 8,
+    "l": 1,
     "day": 3,
     "today": false
    },
    {
     "c": 16,
+    "l": 2,
     "day": 4,
     "today": false
    },
    {
     "c": 21,
+    "l": 2,
     "day": 5,
     "today": false
    }
@@ -75,36 +82,43 @@
   [
    {
     "c": 19,
+    "l": 2,
     "day": 6,
     "today": false
    },
    {
     "c": 18,
+    "l": 2,
     "day": 7,
     "today": false
    },
    {
     "c": 11,
+    "l": 1,
     "day": 8,
     "today": false
    },
    {
     "c": 15,
+    "l": 2,
     "day": 9,
     "today": false
    },
    {
     "c": 20,
+    "l": 2,
     "day": 10,
     "today": false
    },
    {
     "c": 42,
+    "l": 4,
     "day": 11,
     "today": false
    },
    {
     "c": 32,
+    "l": 3,
     "day": 12,
     "today": false
    }
@@ -112,15 +126,22 @@
   [
    {
     "c": 8,
+    "l": 1,
     "day": 13,
     "today": false
    },
    {
     "c": 2,
+    "l": 1,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "l": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
