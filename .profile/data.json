@@ -1,13 +1,13 @@
 {
- "key": "70e5d3cc",
+ "key": "d4082a77",
  "stars": 1,
- "contributions": 1124,
- "repos": 16,
+ "contributions": 1133,
+ "repos": 17,
  "followers": 0,
  "languages": [
   [
    "Dart",
-   5935850
+   5941362
   ],
   [
    "Rust",
@@ -15,23 +15,23 @@
   ],
   [
    "JavaScript",
-   734317
+   2389894
   ],
   [
-   "TypeScript",
-   322185
+   "HTML",
+   1507043
   ],
   [
    "CSS",
-   280087
+   869612
+  ],
+  [
+   "TypeScript",
+   385808
   ],
   [
    "Go",
    264638
-  ],
-  [
-   "HTML",
-   157331
   ]
  ],
  "days": [
@@ -161,8 +161,8 @@
     "today": false
    },
    {
-    "c": 13,
-    "l": 1,
+    "c": 22,
+    "l": 2,
     "day": 26,
     "today": true
    }
@@ -210,6 +210,15 @@
    "fork": false,
    "stars": 0,
    "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "portfolio",
+   "url": "https://github.com/ibro-3/portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
