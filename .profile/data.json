@@ -1,8 +1,8 @@
 {
- "key": "e5119252",
+ "key": "85f120d8",
  "stars": 1,
- "contributions": 1274,
- "repos": 17,
+ "contributions": 1276,
+ "repos": 18,
  "followers": 0,
  "languages": [
   [
@@ -19,15 +19,15 @@
   ],
   [
    "HTML",
-   1507043
+   1507432
   ],
   [
    "CSS",
-   869612
+   872934
   ],
   [
    "TypeScript",
-   385808
+   432179
   ],
   [
    "Go",
@@ -143,8 +143,8 @@
     "today": false
    },
    {
-    "c": 0,
-    "l": 0,
+    "c": 2,
+    "l": 1,
     "day": 30,
     "today": true
    },
@@ -154,8 +154,8 @@
   ]
  ],
  "streak": {
-  "current": 60,
-  "longest": 60
+  "current": 61,
+  "longest": 61
  },
  "pins": [
   {
@@ -187,6 +187,15 @@
     "flutter",
     "yt-dlp"
    ]
+  },
+  {
+   "name": "fiche-dj",
+   "url": "https://github.com/ibro-3/fiche-dj",
+   "text": "Fiche-DJ — assistant indépendant de déclaration d'incident pour DJ-CERT (Concours national de l'innovation en cybersécurité, Djibouti)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
   },
   {
    "name": "amux",
