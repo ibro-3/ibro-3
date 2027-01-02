@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "ibro-3",
-  "seed": "#7BB5E0",
+  "seed": "#7BB5DF",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -98,10 +98,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "ytdlp",
-      "tasks",
-      "mailin",
-      "react-dashboard"
+      "nowpill",
+      "ydj2",
+      "amux",
+      "snarf"
     ],
     "overrides": {},
     "empty": "No description yet.",
@@ -131,11 +131,11 @@
         "url": "https://github.com/ibro-3"
       },
       {
-        "icon": "brand:linkedin",
+        "icon": "work",
         "url": "https://linkedin.com/in/ibro-3"
       },
       {
-        "icon": "brand:twitter",
+        "icon": "brand:x",
         "url": "https://x.com/ibro_3"
       }
     ],
