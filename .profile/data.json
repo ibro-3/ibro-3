@@ -1,7 +1,7 @@
 {
- "key": "df270637",
+ "key": "5c3c029e",
  "stars": 1,
- "contributions": 1312,
+ "contributions": 1313,
  "repos": 18,
  "followers": 0,
  "languages": [
@@ -38,43 +38,36 @@
   [
    {
     "c": 10,
-    "l": 1,
     "day": 13,
     "today": false
    },
    {
     "c": 25,
-    "l": 2,
     "day": 14,
     "today": false
    },
    {
     "c": 34,
-    "l": 2,
     "day": 15,
     "today": false
    },
    {
     "c": 47,
-    "l": 3,
     "day": 16,
     "today": false
    },
    {
     "c": 39,
-    "l": 2,
     "day": 17,
     "today": false
    },
    {
     "c": 13,
-    "l": 1,
     "day": 18,
     "today": false
    },
    {
     "c": 16,
-    "l": 1,
     "day": 19,
     "today": false
    }
@@ -82,43 +75,36 @@
   [
    {
     "c": 84,
-    "l": 4,
     "day": 20,
     "today": false
    },
    {
     "c": 24,
-    "l": 2,
     "day": 21,
     "today": false
    },
    {
     "c": 24,
-    "l": 2,
     "day": 22,
     "today": false
    },
    {
     "c": 6,
-    "l": 1,
     "day": 23,
     "today": false
    },
    {
     "c": 17,
-    "l": 1,
     "day": 24,
     "today": false
    },
    {
     "c": 17,
-    "l": 1,
     "day": 25,
     "today": false
    },
    {
     "c": 24,
-    "l": 2,
     "day": 26,
     "today": false
    }
@@ -126,43 +112,36 @@
   [
    {
     "c": 55,
-    "l": 3,
     "day": 27,
     "today": false
    },
    {
     "c": 47,
-    "l": 3,
     "day": 28,
     "today": false
    },
    {
     "c": 37,
-    "l": 2,
     "day": 29,
     "today": false
    },
    {
     "c": 12,
-    "l": 1,
     "day": 30,
     "today": false
    },
    {
     "c": 9,
-    "l": 1,
     "day": 31,
     "today": false
    },
    {
     "c": 13,
-    "l": 1,
     "day": 1,
     "today": false
    },
    {
-    "c": 4,
-    "l": 1,
+    "c": 5,
     "day": 2,
     "today": true
    }
